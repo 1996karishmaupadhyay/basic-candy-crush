@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.page{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(203, 121, 14);
+}
+#main-layout{
+    height: 100%;
+    width: 100%;
+   
+}
+.row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rectangle{
+    height: 50px;
+    width: 50px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
